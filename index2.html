@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Your favourite music is here</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Spotify">Spotify</li>
+            <li>Home</li>
+            <li>About</li>
+            <li class="searchBox">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search tracks...">
+            </li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songList">
+            <h1>Songs You Admire Are Here</h1>
+            <div class="songItemContainer">
+                <div class="songItem active">
+                    <img src="1.jpg" alt="Hot Gum">
+                    <span class="songName">Hot Gum</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">3:30 
+                            <span class="songItemPlay" id="0"><i class="fa-solid fa-play"></i></span>
+                        </span>
+                    </span>
+                </div>
+                <div class="songItem">
+                    <img src="2.jpg" alt="I See Red">
+                    <span class="songName">I See Red</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">3:30 
+                            <span class="songItemPlay" id="1"><i class="fa-solid fa-play"></i></span>
+                        </span>
+                    </span>
+                </div>
+                <div class="songItem">
+                    <img src="3.jpg" alt="Earned It">
+                    <span class="songName">Earned It</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">3:30 
+                            <span class="songItemPlay" id="2"><i class="fa-solid fa-play"></i></span>
+                        </span>
+                    </span>
+                </div>
+                <div class="songItem">
+                    <img src="4.jpg" alt="Bad Boys">
+                    <span class="songName">Bad Boys</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">3:30 
+                            <span class="songItemPlay" id="3"><i class="fa-solid fa-play"></i></span>
+                        </span>
+                    </span>
+                </div>
+                <div class="songItem">
+                    <img src="5.jpg" alt="Kalyani">
+                    <span class="songName">Kalyani</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">3:30 
+                            <span class="songItemPlay" id="4"><i class="fa-solid fa-play"></i></span>
+                        </span>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="songBanner"></div>
+    </div>
+
+    <div class="bottom">
+        <input id="myProgressBar" type="range" name="range" value="0" min="0" max="100">
+
+        <div class="icons">
+            <span id="masterBackward"><i class="fa-solid fa-backward-step"></i></span>
+            <span id="masterPlay"><i class="fa-solid fa-play"></i></span>
+            <span id="masterForward"><i class="fa-solid fa-forward-step"></i></span>
+        </div>
+
+        <div class="songInfo">
+            <img src="play.gif" id="gif" alt="">
+            <span id="masterSongName">Hot Gum</span>
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/e4926f0b79.js" crossorigin="anonymous"></script>
+    <script src="app2.js"></script>
+</body>
+
+</html>
